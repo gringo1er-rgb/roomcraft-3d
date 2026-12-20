@@ -1,11 +1,16 @@
-# RoomCraft 3D
+<p align="center">
+  <img src="docs/logo.png" alt="RoomCraft 3D Logo" width="160" />
+</p>
 
-> **créé par Hervé D**
+<h1 align="center">RoomCraft 3D</h1>
 
-Application Android native (Kotlin + Jetpack Compose + ARCore + OpenGL ES 3.0) conçue pour transformer un **Google Pixel 9 Pro** en scanner 3D de pièces, éditeur de plans 2D cotés et studio de décoration intérieure.
+<p align="center">
+  <strong>créé par Hervé D</strong><br/>
+  Scanner 3D ARCore • Plans 2D cotés • Navigation & Décoration 3D pour Google Pixel 9 Pro
+</p>
 
 ## Télécharger l'APK
-Rendez-vous dans l'onglet **[Releases](https://github.com/gringo1er-rgb/roomcraft-3d/releases)** pour télécharger directement `RoomCraft3D-v1.0.0.apk` sur votre Pixel 9 Pro.
+Rendez-vous dans l'onglet **[Releases](https://github.com/gringo1er-rgb/roomcraft-3d/releases)** pour télécharger directement le dernier APK (`RoomCraft3D-v1.0.1.apk`) sur votre Pixel 9 Pro.
 
 ## Fonctionnalités
 - **Scanner ARCore guidé** : détection sol/murs + Depth API, assistance d'angles droits 90°, mesures en direct (mètres & m²), placement des portes, fenêtres et calibration de la hauteur sous plafond.

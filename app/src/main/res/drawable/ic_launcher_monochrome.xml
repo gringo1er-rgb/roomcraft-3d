@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Left interior wall -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.95"
+        android:pathData="M54,28 L31,41 L31,67 L54,54 Z" />
+    <!-- Right interior wall -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.72"
+        android:pathData="M54,28 L77,41 L77,67 L54,54 Z" />
+    <!-- Isometric floor with blueprint accent -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.45"
+        android:pathData="M54,54 L77,67 L54,80 L31,67 Z" />
+    <!-- Crisp outer architectural outline -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M54,28 L77,41 L77,67 L54,80 L31,67 L31,41 Z" />
+    <!-- AR Corner anchor dots -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,77 A3,3 0 1,0 54,83 A3,3 0 1,0 54,77 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M31,64 A2.5,2.5 0 1,0 31,69 A2.5,2.5 0 1,0 31,64 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M77,64 A2.5,2.5 0 1,0 77,69 A2.5,2.5 0 1,0 77,64 Z" />
+</vector>
